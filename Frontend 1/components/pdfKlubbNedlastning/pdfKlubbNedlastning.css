@@ -1,0 +1,172 @@
+/* 
+Penere css for en pdf uploader, med hjelp fra AI 
+*/
+.pdf-uploader-container {
+  font-family: 'Calibri Light';
+  max-width: 500px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 30px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.pdf-uploader-container:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.pdf-uploader-container h3 {
+  font-family: 'Calibri Light';
+  color: #2d3748;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.pdf-uploader-container h3::after {
+  font-family: 'Calibri Light';
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #4299e1, #3182ce);
+  border-radius: 3px;
+}
+
+.pdf-upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.pdf-file-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  color: #4a5568;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.pdf-file-input:hover {
+  border-color: #a0aec0;
+  background-color: #f0f5ff;
+}
+
+.pdf-file-input:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+}
+
+.pdf-button {
+  font-family: 'Calibri Light';
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pdf-button:hover {
+  background: linear-gradient(135deg, #3182ce, #2b6cb0);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.pdf-button:active {
+  transform: translateY(0);
+}
+
+.pdf-button:disabled {
+  background: #e2e8f0;
+  color: #a0aec0;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.selected-files {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #ebf8ff;
+  border-radius: 8px;
+  color: #2b6cb0;
+  font-size: 0.9rem;
+  border-left: 4px solid #4299e1;
+  word-break: break-word;
+}
+
+.pdf-status-message {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pdf-status-message::before {
+  content: '';
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.pdf-status-success {
+  color: #276749;
+  background-color: #f0fff4;
+  border-left: 4px solid #48bb78;
+}
+
+.pdf-status-success::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2348bb78'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z'/%3E%3C/svg%3E");
+}
+
+.pdf-status-error {
+  color: #9b2c2c;
+  background-color: #fff5f5;
+  border-left: 4px solid #f56565;
+}
+
+.pdf-status-error::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23f56565'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z'/%3E%3C/svg%3E");
+}
+
+/* Animation for uploading state */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.pdf-button[disabled]:not(.pdf-button-delete) {
+  animation: pulse 1.5s infinite;
+}

@@ -1,0 +1,180 @@
+/* KK - filen inneholder foreløpig noen duplikate stiler fra blogListe og blogItem ifra blogListe.css
+ * Disse er bare til referanse for å endre ting med mer spesifikke css selektorer.
+ */
+
+ .statistikk-wrapper {  
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fff;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .statistikk-headline {
+    margin-bottom: 6px;
+  }
+  
+  .statistikk-container {
+    display: flex;  
+    width: 100%;
+    max-width: 580px;
+  }
+  
+  .stat-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    height: 60px;
+    margin: 10px 0;
+    background-color: #f9f9f9;
+  }
+  
+  .stat-box-venstre {  
+    border-right: 1px;
+    border: 2px solid #77c6ff;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 10px;  
+  }
+  
+  .stat-box-høyre {  
+    border: 2px solid #77c6ff;
+    border-left: 1px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 0;
+  }
+  
+  .stat-beskrivelse {
+    color: #6d6d6d;
+  }
+  
+  /* Dette er bare en referanse til hva som står i blogListe */
+  
+  .blogListe {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto; 
+    border: 1px solid #ccc;
+    border-radius: 10px; 
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Samme med denne, (bare for å se hva som skal forandres med mer spesifikke selektore) */
+  
+  .blog-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    border-radius: 0px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .statistikk-wrapper .blogListe {
+    max-width: 580px;
+    box-shadow: none;
+    border: 2px solid #77c6ff;
+    margin: 8px auto;
+    padding: 0px;  
+  }
+  
+  .statistikk-wrapper .blog-item {
+    margin-bottom: 10px;
+    margin-bottom: 0px;
+    
+  }
+  
+  .statistikk-wrapper .blog-item:first-child {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 0px;
+  }
+  
+  .statistikk-wrapper .blog-item:last-child {
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    margin-bottom: 0px;
+  }
+  
+  .spillsortering {
+    display: flex;  
+    width: 100%;
+    max-width: 580px;
+  }
+  
+  .btnSorter {
+    flex: 1;
+    padding: 10px;  
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-bottom: 2px solid #77c6ff;
+    transition: background-color 0.15s ease;
+  
+  }
+  
+  .btnSorterSiste {  
+    border-top-left-radius: 10px;
+    border-top-right-radius: 0px;  
+    border-right: 1px solid #77c6ff; 
+  }
+  
+  .btnSorterBeste {  
+    border-top-left-radius: 0px;
+    border-top-right-radius: 10px;  
+    border-left: 1px solid #77c6ff; 
+  }
+  
+  .btnSorterSiste:hover {
+    background-color: #d4eeff;
+    border-top-left-radius: 9px; /* Dette er bare for å fylle inn hjørnene bedre */
+    cursor: pointer;
+  }
+  
+  .btnSorterBeste:hover {  
+    background-color: #d4eeff;
+    border-top-right-radius: 9px;
+    cursor: pointer;
+  }
+  
+  .btnSorterSiste.aktiv {
+    background-color: #77c6ff;
+    border-top-left-radius: 7px;
+  }
+  
+  .btnSorterBeste.aktiv {
+    background-color: #77c6ff;
+    border-top-right-radius: 7px;
+  }
+  
+  .statlinje {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .stat-beskjed {
+    margin: 16px auto 150px auto;
+    text-align: center;
+  }  
+  
+  @media (min-width: 768px) {
+    .statistikk-container {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  
+    .box {
+      width: 45%;
+    }
+  }

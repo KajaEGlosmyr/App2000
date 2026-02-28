@@ -1,0 +1,28 @@
+
+.overskriftknapp{
+    border: none;
+    font-size: 20px;
+    font-family: 'Calibri Light';
+    font-weight: bold;
+}
+
+.ikon{
+    height:auto;
+    width: 20px;
+}
+
+.spillknapp{
+    width:80px;
+    height:35px;
+    background-color: rgb(255, 146, 79);
+    border: rgb(255, 146, 79);
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+}
+
+.banenavnbeholder{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}

@@ -1,0 +1,227 @@
+.editorpanel{
+    background-color: rgba(255, 255, 255, 1.0);
+    border-radius: 10px;
+    padding-top: 35px;
+    position: fixed;
+    top: 83%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 450px;
+    height: 25%;
+    z-index: 1000;
+}
+
+.beskjed{
+    background-color: rgb(229, 229, 229);
+    border-radius: 10px 10px 10px 0px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+    position: absolute;
+    width: 300px;
+    bottom: 70%;
+    left: 70%;
+    padding: 10px;
+    z-index: 9;
+}
+
+.overskrift{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(239, 239, 239);
+    padding: 10px;
+    width: 100%;
+    height: 36px;
+    position: absolute;
+    top: 0px;
+    left: 0px; /*må presiseres fordi forelder har padding*/
+    z-index: 100;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+    align-items: center; 
+}
+
+.leggTilknapp{
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    position: absolute;
+    right: 5px;
+    top: 3px;
+}
+
+.slettknapp{
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    position: absolute;
+    left: 5px;
+    top: 3px;
+}
+.knappeikon{
+    height: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.banebak{
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    position: absolute;
+    left: 25%;
+    top: 3px;
+}
+.banefrem{
+    height: 30px;
+    width: 30px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    position: absolute;
+    left: 65%;
+    top: 3px;
+}
+
+.plasseringsknapper{
+    background-color: bisque;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: fixed;
+    z-index: 100;
+}
+
+.plasseringsbildeTee{
+    width: 38px;
+    height: auto;
+    top: 57%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: fixed;
+    z-index: 100;
+}
+
+.plasseringsbildeHull{
+    width: 38px;
+    height: auto;
+    top: 53%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: fixed;
+    z-index: 100;
+}
+
+.plasseringsbildeKontroller{
+    width: 25px;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+
+.kart{
+    width: 100%;
+    height: 100%
+}
+
+.kartbeholder{
+    width: 100%;
+    height: calc(100vh - 100px);
+}
+
+.kontrollerWrapper{
+    display: flex; /* Setter infoboksbeholderen som fleks container */
+    justify-content: center; /* Sentraliserer elementene horisontalt */
+}
+.kontrollerBoks{
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(119, 198, 255);
+    border-radius: 5px;
+    margin: 5px;
+    width: 100px;
+    height: 65px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    position: relative;
+}
+.venstreKontollerKnapp{
+    position: absolute;
+    height: 40px;
+    width: 50%;
+    bottom: 0px;
+    left: 0px;
+    border-bottom-left-radius: 5px;
+    background-color: rgb(119, 198, 255);
+    border: none;
+    border-right: 1px solid rgb(239, 239, 239);;
+}
+.høyreKontollerKnapp{
+    position: absolute;
+    height: 40px;
+    width: 50%;
+    bottom: 0px;
+    right: 0px;
+    border-bottom-right-radius: 5px;
+    background-color: rgb(119, 198, 255);
+    border: none;
+    border-left: 1px solid rgb(239, 239, 239);;
+}
+
+.forkastknapp{
+    width:80px;
+    height:35px;
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(255, 146, 79);
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+
+.lagreknapp{
+    width:80px;
+    height:35px;
+    background-color: rgb(255, 146, 79);
+    border: rgb(255, 146, 79);
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.finnPosKnapp{
+    position: absolute;
+    top: 105px;
+    left: 5px;
+    height: 40px;
+    width: 40px;
+    z-index: 9;
+    border-radius: 10px;
+    border: none;
+}
+
+.posisjonsikon{
+    width: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

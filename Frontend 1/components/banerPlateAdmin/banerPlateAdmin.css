@@ -1,0 +1,92 @@
+/*
+AM css for banerplateadmin!
+Med hjelp fra AI!
+
+*/
+.baner-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.baner-buttons-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Changed from flex-start to center */
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.baner-button.add-button {
+  background-color: rgb(255, 146, 79);
+  color: white;
+  font-weight: bold;
+  margin: 0 auto; /* Add this line to center horizontally */
+}
+.baner-buttons-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.add-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 1rem;
+}
+
+.baner-button {
+  padding: 1rem 1.5rem;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+  min-width: 200px;
+  font-size: 1rem;
+}
+
+.baner-button:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+
+.baner-button.add-button:hover {
+  background-color: rgb(249, 124, 46);
+}
+.textLeggTil{
+  color: white;
+  display: inline-block;
+  font-size: 1.6rem;
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .baner-buttons-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .baner-buttons-group {
+    width: 100%;
+    align-items: center;
+  }
+  
+  .add-button-container {
+    margin: 1rem 0;
+    order: 1;
+    width: 100%;
+  }
+  
+  .baner-button {
+    width: 100%;
+    max-width: 300px;
+  }
+}

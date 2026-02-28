@@ -1,0 +1,118 @@
+/* 
+ AM Her skal en samlet header css samles, denne vil vises i alle sider
+til webapplikasjonen og er mobilskalerings vennelig!!
+ */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  height: 80px; /* Adjust the height as needed */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+
+.logo {
+  display: flex;
+  align-items: center; /* Center the logo vertically */
+  margin-left: 10px;
+  
+}
+
+.logo img {
+  height: 60px; 
+  width: auto; 
+}
+
+
+.nav {
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav a:hover {
+  color: #0070f3;
+}
+
+.hamburgerMenu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  margin: 4px 0;
+  transition: transform 0.4s, opacity 0.4s;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: translateY(-100%);
+    z-index: 10;
+  }
+
+  .nav.open {
+    display: flex;
+    transform: translateY(0);
+  }
+
+  .nav a {
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hamburgerMenu {
+    display: flex;
+  }
+
+  /* v3 AM mere dynamisk meny */
+  .hamburgerMenu.open .bar:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .hamburgerMenu.open .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburgerMenu.open .bar:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+}
+
+.subheader {
+  height: 20px; /* 1/4 of the header height */
+  background-color: #add8e6; /* Light blue color */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  
+}

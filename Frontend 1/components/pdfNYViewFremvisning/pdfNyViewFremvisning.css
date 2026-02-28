@@ -1,0 +1,58 @@
+/* PDF Viewer Container */
+.pdf-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    font-family: 'Calibri Light';
+  }
+  
+  /* Title */
+  .pdf-container h2 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Dropdown Select */
+  .pdf-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 16px;
+  }
+  
+  /* PDF Viewer Frame */
+  .pdf-viewer {
+    width: 100%;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  /* Loading and Error Messages */
+  .pdf-container p {
+    text-align: center;
+    color: #666;
+    padding: 10px;
+  }
+  
+  .error-message {
+    color: #d32f2f;
+    background-color: #ffebee;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 600px) {
+    .pdf-container {
+      padding: 10px;
+    }
+    
+    .pdf-viewer iframe {
+      height: 400px;
+    }
+  }

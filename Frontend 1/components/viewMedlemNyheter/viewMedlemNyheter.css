@@ -1,0 +1,54 @@
+/*
+Css for viewMedlemNyheter, bruker fra andre komponenter, viewMedlemIkkeNyheter!
+*/
+.news-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.news-container h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.news-container ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.news-container li {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 15px; /* Add space between posts */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.news-container li h3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #040505;
+}
+
+.news-container li p {
+  font-size: 1em;
+  color: #555;
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+  margin-top: 20px;
+}

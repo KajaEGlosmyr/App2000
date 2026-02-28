@@ -1,0 +1,186 @@
+/* css for medlem input textbox med hjelp fra AI */
+.input-text-box {
+  max-width: 500px;
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: 'Calibri Light';
+}
+
+.input-text-box h3 {
+  margin-top: 0;
+  color: #2d3748;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  min-height: 100px;
+}
+
+button {
+  background-color: #4299e1;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #e53e3e;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  background: #fff5f5;
+  border-radius: 4px;
+}
+
+/* Specific styles for each type */
+.ikke-medlem {
+  border-top: 4px solid #48bb78; /* Green */
+}
+
+.medlem {
+  border-top: 4px solid #4299e1; /* Blue */
+}
+
+.input-container {
+padding: 20px;
+border: 1px solid #ddd;
+border-radius: 5px;
+background-color: #f9f9f9;
+max-width: 600px;
+margin: 0 auto;
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.input-container h3 {
+font-size: 1.5em;
+font-weight: bold;
+margin-bottom: 15px;
+color: #333;
+}
+
+.input-container form {
+display: flex;
+flex-direction: column;
+}
+
+.input-container input,
+.input-container textarea {
+width: 100%;
+margin-bottom: 10px;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 1em;
+background-color: white;
+}
+
+.input-container textarea {
+min-height: 100px;
+resize: none;
+}
+
+.input-container button {
+padding: 10px 16px;
+background-color: #007bff;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 1em;
+font-weight: bold;
+align-self: flex-end;
+}
+
+.input-container button:hover {
+background-color: #0056b3;
+}
+
+.input-container p {
+margin-top: 10px;
+font-size: 1em;
+}
+
+.input-container p.error {
+color: red;
+}
+
+.input-container p.success {
+color: green;
+}
+
+.inputTextBox {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px; /* Limit the width */
+  border: 1px solid #ccc;
+  border-radius: 10px; /* Add rounded corners */
+  background-color: white;
+  padding: 20px;
+  margin: 20px auto; /* Center the box horizontally */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.inputTextBox input,
+.inputTextBox textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+.inputTextBox textarea {
+  min-height: 100px;
+  resize: none; /* Prevent resizing */
+}
+
+.inputTextBox button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+.inputTextBox button:hover {
+  background-color: #0056b3;
+}
+
+.inputTextBox p {
+  margin-top: 10px;
+  font-size: 1em;
+}
+
+.inputTextBox p.error {
+  color: red;
+}
+
+.inputTextBox p.success {
+  color: green;
+}

@@ -1,0 +1,55 @@
+/* General container styling */
+.turnering-plate1 {
+  background-color: rgb(228, 228, 228);
+  border: 1px solid #ddd; 
+  border-radius: 8px; /* Rounded corners */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover effect */
+}
+
+.turnering-plate1 {
+  background-color: rgb(245, 245, 245); 
+  border: 1px solid #ddd; 
+  border-radius: 8px; /* Rounded corners */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover effect */
+}
+
+/* Hover effect */
+.turnering-plate:hover {
+  transform: translateY(-4px); /* Slight lift on hover */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+/* Title styling */
+.turnering-plate h2 {
+  font-size: 1.5rem; /* Larger font size for the title */
+  color: #333; /* Dark text for readability */
+  margin-bottom: 8px; /* Space below the title */
+}
+
+/* Subtext styling */
+.turnering-plate p {
+  font-size: 1rem; /* Standard font size */
+  color: #555; /* Slightly lighter text for subtext */
+  margin: 4px 0; /* Consistent spacing between paragraphs */
+}
+
+/* Highlighted labels (e.g., Bane, Dato, Klubb) */
+.turnering-plate p strong {
+  color: #000; /* Bold and dark for emphasis */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .turnering-plate {
+    padding: 12px; /* Reduce padding on smaller screens */
+  }
+
+  .turnering-plate h2 {
+    font-size: 1.25rem; /* Slightly smaller title font size */
+  }
+
+  .turnering-plate p {
+    font-size: 0.9rem; /* Slightly smaller text size */
+  }
+
+}

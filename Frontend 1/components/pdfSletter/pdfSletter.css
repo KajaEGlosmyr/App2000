@@ -1,0 +1,68 @@
+/*
+AM Samme stil fra tideligere samt litt AI hjelp
+*/
+.pdf-sletter-container {
+    margin: 1rem 0;
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+  }
+  
+  .pdf-sletter-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .pdf-sletter-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  }
+  
+  .pdf-filename {
+    flex: 1;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .pdf-size {
+    margin: 0 1rem;
+    color: #666;
+    font-size: 0.9em;
+  }
+  
+  .slett-knapp {
+    padding: 0.4rem 0.8rem;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+  }
+  
+  .slett-knapp:hover {
+    background-color: #c0392b;
+  }
+  
+  .slett-knapp:disabled {
+    background-color: #95a5a6;
+    cursor: not-allowed;
+  }
+  
+  .error-message {
+    color: #e74c3c;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    background-color: #fadbd8;
+    border-radius: 4px;
+    text-align: center;
+  }

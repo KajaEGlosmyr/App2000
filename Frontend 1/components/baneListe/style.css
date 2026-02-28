@@ -1,0 +1,33 @@
+/*
+AM styles for baneliste 
+*/
+.container {
+    padding: 1px;
+    width: 5000px;
+    height: 400px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+.box1 {
+  border-radius: 8px;
+  padding: 5px;
+  background-color: rgb(228, 228, 228);
+  
+} 
+
+.box2 {
+  border-radius: 8px;
+  padding: 5px;
+  background-color: rgb(245, 245, 245);
+ 
+}
+
+.font {
+  font-weight: bold;
+}

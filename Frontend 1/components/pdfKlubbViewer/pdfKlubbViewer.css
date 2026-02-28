@@ -1,0 +1,52 @@
+/*
+Css for pdfKlubbViewer, mye hjelp fra AI
+*/
+
+.pdf-container {
+  padding: 2rem;
+  max-width: 500px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.pdf-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.pdf-item {
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pdf-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-button {
+  background-color: #f9904e;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.pdf-button:hover {
+  background-color: #fa843a;
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+}
