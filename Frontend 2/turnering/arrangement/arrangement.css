@@ -1,0 +1,100 @@
+/* KG? */
+/* KK redigert */
+
+.blogListe {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px; 
+  margin: 20px auto; 
+  border-radius: 10px;
+  padding: 20px;
+  border: none;
+  box-shadow: none;
+}
+
+.blogListe2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  margin: 20px auto; 
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+}
+
+.container {
+    /* background-color: rgb(250, 117, 117); */
+    padding: 1px;
+    max-width: 500px;
+    max-height: 100%; 
+    min-height: 68vh;
+    margin: 0 auto; 
+    overflow-y: auto;
+    box-sizing: border-box;
+    /*box-shadow: 0 0 0 5px rgb(143, 226, 143);*/
+}
+  .content-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 20px;
+  }
+  
+  .profile-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Take full width of parent */
+    max-width: 100%; /* Remove the 500px restriction */
+    margin: 0; /* Remove auto margins */
+    border: none; /* Remove border if you want it to match blogListe2 */
+    border-radius: 0;
+    background-color: transparent;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .container .link-til-bane:hover {
+    text-decoration: underline;
+  }
+
+  .btn-start-turnering{    
+    width:110px;
+    height:35px;
+    margin-left: 385px;
+    background-color: rgb(255, 146, 79);
+    border: rgb(255, 146, 79);
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+    
+}
+
+
+.clean-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #0070f3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .clean-button:hover {
+    background-color: #005bb5;
+  }
+
+@media (max-width: 400px) {
+    .container {
+        padding: 10px;
+        min-width: unset;  /* Tillat å bli smalere på veldig små skjermer */
+        width: 95%;        /* Bruk 95% av skjermbredden */
+    }
+}

@@ -1,0 +1,19 @@
+.container {
+    padding: 1px;
+    width: 600px;
+    max-height: 100%; 
+    min-height: 68vh;
+    margin: 0 auto; 
+    overflow-y: auto;
+    box-sizing: border-box;
+    /*box-shadow: 0 0 0 5px rgb(143, 226, 143);*/
+}
+
+
+@media (max-width: 400px) {
+    .container {
+        padding: 10px;
+        min-width: unset;  /* Tillat å bli smalere på veldig små skjermer */
+        width: 95%;        /* Bruk 95% av skjermbredden */
+    }
+}

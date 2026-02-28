@@ -1,0 +1,15 @@
+.varselbeholder{
+    width: 300px;
+    position: absolute;
+    top: 80px;
+    left: 0px;
+    overflow-y: auto;
+    max-height: 500px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.ikon{
+    width: 15px;
+    height: auto;
+}

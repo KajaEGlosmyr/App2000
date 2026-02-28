@@ -1,0 +1,293 @@
+.finnPosKnapp{
+    position: absolute;
+    top: 105px;
+    left: 5px;
+    height: 40px;
+    width: 40px;
+    z-index: 9;
+    border-radius: 10px;
+    border: none;
+}
+.posisjonsikon{
+    width: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.boks{
+    position: fixed;
+    top: 55%;
+    left: 50%;
+    z-index: 10;
+    transform: translate(-50%, -50%);
+    height: 500px;
+    width: 90%;
+    max-width: 450px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px; 
+    padding: 20px;
+    padding-top: 50px;
+    z-index: 9;
+}
+
+.overskrift{
+    flex-direction: column;
+    background-color: rgb(239, 239, 239);
+    padding: 10px;
+    width: 100%;
+    height: 36px;
+    position: absolute;
+    top: 0px;
+    left: 0px; /*må presiseres fordi forelder har padding*/
+    z-index: 100;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+}
+
+.finnSpillWrapper{
+    width:180px;
+    height:35px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0%);
+}
+.søkefelt{
+    width:140px;
+    height:35px;
+    background-color:rgb(239, 239, 239);
+    border: 1px solid rgb(255, 146, 79);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding-left: 5px;
+    position: absolute;
+}
+.søkefelt:focus{
+    outline: 1px solid rgb(255, 146, 79);
+}
+.tilkoblingsknapp{
+    width:40px;
+    height:35px;
+    background-color: rgb(255, 146, 79);
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+    margin-left: 5px;
+    position: absolute;
+    left: 75%;
+}
+
+.startSpillknapp{
+    width:80px;
+    height:35px;
+    background-color: rgb(255, 146, 79);
+    border: rgb(255, 146, 79);
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: 'Calibri';
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+  }
+
+.medspillermelding{
+    position: absolute;
+    width: 140px;
+    top: 110px;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.medspillerliste{
+    position: absolute;
+    width: 140px;
+    top: 110px;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+.spillboks{
+    background-color: rgba(255, 255, 255, 1.0);
+    border-radius: 10px;
+    padding-top: 35px;
+    position: fixed;
+    top: 83%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 450px;
+    height: 30%;
+    z-index: 1000;
+}
+
+.infoboks{
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 146, 79);
+    color: rgb(255, 146, 79);
+    border-radius: 5px;
+    margin: 10px;
+    width: 70px;
+    height: 30px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.infoboksbeholder{
+    display: flex; /* Setter infoboksbeholderen som fleks container */
+    justify-content: center; /* Sentraliserer elementene horisontalt */
+}
+
+.kastboks{
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(255, 146, 79);
+    border-radius: 5px;
+    margin: 10px;
+    width: 100px;
+    height: 100px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    position: relative;
+    margin-right: 25px;
+}
+
+.reduserAntKast{
+    background-color: rgb(255, 146, 79);
+    border: 0px solid;
+    width: 50px;
+    height: 40px;
+    font-size: 50px;
+    font-family: 'Calibri';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    border-bottom-left-radius: 5px;
+    border-right: 0.5px solid rgb(239, 239, 239);
+}
+
+.økAntKast{
+    background-color: rgb(255, 146, 79);
+    border: 0px solid;
+    width: 50px;
+    height: 40px;
+    font-size: 50px;
+    font-family: 'Calibri';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border-bottom-right-radius: 5px;
+    border-left: 0.5px solid rgb(239, 239, 239);
+}
+
+.hullboks{
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(119, 198, 255);
+    border-radius: 5px;
+    margin: 10px;
+    width: 100px;
+    height: 100px;
+    font-size: 16px;
+    font-family: 'Calibri Light';
+    display: flex;
+    align-items: top;
+    justify-content: center;
+    position: relative;
+    margin-left: 25px;
+}
+
+.nesteHull{
+    background-color: rgb(119, 198, 255);
+    border: 0px solid;
+    width: 100px;
+    height: 40px;
+    font-size: 30px;
+    font-family: 'Calibri';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.telleroverskrift{
+    font-size: 15px;
+    font-family: 'Calibri';
+    color: rgb(111, 111, 111)
+}
+
+.spillteller{
+    font-size: 30px;
+    font-family: 'Calibri';
+}
+
+.resboks{
+    position: absolute;
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(255, 146, 79);
+    border-radius: 5px;
+    height: 30%;
+    width: 80%;
+    left: 50%;
+    top: 15%;
+    transform: translate(-50%, 0%);
+    overflow: auto;
+}
+
+.motstanderresboks{
+    position: absolute;
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(255, 146, 79);
+    border-radius: 5px;
+    height: 35%;
+    width: 80%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, 0%);
+    overflow: auto;
+}
+
+.refreshknapp{
+    position: absolute;
+    height: 34px;
+    width: 34px;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgb(239, 239, 239);
+    border: 1px solid rgb(119, 198, 255);
+    border-radius: 17px;
+}
+
+.ikonibilde{
+    position: absolute;
+    height: 24px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+
+.statbeholder{
+    border: 1px solid rgb(184, 184, 184);
+    background-color: rgb(239, 239, 239);
+    padding: 3px;
+    width: 25%;
+}

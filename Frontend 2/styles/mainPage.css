@@ -1,0 +1,36 @@
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+ 
+}
+
+.clean-button {
+  padding: 10px 20px;
+  font-family: 'Calibri Light';
+  font-size: 30px;
+  color: #010101;
+  background-color: #f9904e;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.clean-button:hover {
+  background-color: #fc7928;
+}
+
+.background-container {
+  position: relative;
+  width: 100%;
+  height: 300px; /* Adjust the height as needed */
+  overflow: hidden;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

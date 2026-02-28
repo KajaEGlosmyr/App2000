@@ -1,0 +1,38 @@
+/* AM? */
+/* KK redigert */
+
+.seProfile-main {
+  max-width: 600px;
+  margin: 0 auto;  
+}
+
+.button-container {
+    display: flex; /* Use flexbox for alignment */
+    justify-content: center; /* Center horizontally */
+    margin: 10px 0; /* Add spacing above and below */
+    position: relative;
+  }
+
+.blue-button {
+  background-color:  #77c6ff;/* Blue background */  
+  color: black; /* White text */
+  font-weight: 600;
+  border: none; /* Remove border */
+  padding: 10px 20px; /* Add padding */
+  border-radius: 10px; /* Rounded corners */
+  font-size: 12px; /* Font size */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth hover effect */ 
+  position: absolute;
+  top: -25px;
+  right: 5px;
+}
+
+.blue-button:hover {
+  background-color: #389fe8; /* Darker blue on hover */
+}
+
+.blue-button:active {
+  background-color: #0b7dce; /* Even darker blue when clicked */
+  transform: scale(0.98); /* Slightly shrink the button on click */
+}
